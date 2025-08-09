@@ -1,0 +1,14 @@
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\bin\Debug\net9.0\AnimalInheritanceDemo.exe
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\bin\Debug\net9.0\AnimalInheritanceDemo.deps.json
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\bin\Debug\net9.0\AnimalInheritanceDemo.runtimeconfig.json
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\bin\Debug\net9.0\AnimalInheritanceDemo.dll
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\bin\Debug\net9.0\AnimalInheritanceDemo.pdb
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.AssemblyInfoInputs.cache
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.AssemblyInfo.cs
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.csproj.CoreCompileInputs.cache
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.dll
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\refint\AnimalInheritanceDemo.dll
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.pdb
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\AnimalInheritanceDemo.genruntimeconfig.cache
+C:\Users\Fulbert Aseye\Desktop\dcit318-assignment2-ID\AnimalInheritanceDemo\obj\Debug\net9.0\ref\AnimalInheritanceDemo.dll
